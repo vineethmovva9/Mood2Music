@@ -2,7 +2,7 @@
 
 **AI-powered Spotify playlist generator that understands your mood.**
 
-Describe how you're feeling in natural language — Mood2Music uses GPT-4o to analyze the emotional nuance of your words, maps it to Spotify audio features (valence, energy, danceability, acousticness, tempo), and generates a personalized 20-track playlist saved directly to your Spotify account.
+Describe how you're feeling with a verb or two: Mood2Music uses GPT-4o to analyze the emotional nuance of your words and map it to Spotify audio features (valence, energy, danceability, acousticness, tempo). It then generates a personalized 20-track playlist saved directly to your Spotify account.
 
 ## Tech Stack
 
@@ -125,19 +125,3 @@ src/
 │   └── prisma.ts                  # Database client
 └── types/
     └── index.ts                   # TypeScript interfaces + NextAuth augmentation
-```
-
-## Deployment
-
-### Vercel + Neon (Recommended)
-
-1. Push to GitHub
-2. Import in [Vercel](https://vercel.com)
-3. Create a [Neon](https://neon.tech) PostgreSQL database
-4. Update `DATABASE_URL` and change Prisma provider to `"postgresql"`
-5. Set all environment variables in Vercel
-6. Deploy
-
-## License
-
-MIT
