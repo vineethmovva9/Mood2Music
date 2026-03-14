@@ -1,4 +1,4 @@
-# Mood2Music 🎵
+# Mood2Music 
 
 **AI-powered Spotify playlist generator that understands your mood.**
 
